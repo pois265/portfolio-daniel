@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d19">
+  <meta name="description" content="Portfólio de Daniel: design, criação digital, identidade visual e materiais personalizados.">
+  <title>Daniel | Design & Criação Digital</title>
+  <style>
+    :root{--bg:#080d19;--panel:#101a2d;--blue:#39a8ff;--text:#f3f7ff;--muted:#a9b8cf;--line:rgba(137,177,226,.18);--glow:rgba(38,143,255,.22)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--text);background:radial-gradient(ellipse at 80% 0%,rgba(21,103,190,.2),transparent 38rem),radial-gradient(ellipse at 0% 35%,rgba(22,74,140,.13),transparent 34rem),var(--bg);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}header{position:sticky;top:0;z-index:10;background:rgba(8,13,25,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;letter-spacing:.08em;font-size:1.05rem}.brand span,h1 span{color:var(--blue)}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--blue)}
+    .hero{padding:96px 0 78px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:54px}.eyebrow{color:#83c8ff;text-transform:uppercase;letter-spacing:.19em;font-size:.76rem;font-weight:800}
+    h1{font-size:clamp(3.1rem,8vw,6.2rem);line-height:.98;letter-spacing:-.065em;margin:18px 0}h1 span{text-shadow:0 0 32px var(--glow)}.hero p{max-width:610px;color:var(--muted);font-size:1.1rem}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:750;border:1px solid var(--line);transition:.2s}.btn.primary{color:#04101f;background:linear-gradient(135deg,#78c9ff,#238cff);border:0;box-shadow:0 10px 35px var(--glow)}.btn:hover{transform:translateY(-2px)}
+    .hero-card{min-height:340px;padding:28px;border-radius:26px;border:1px solid rgba(96,166,235,.28);background:linear-gradient(145deg,rgba(24,47,79,.95),rgba(11,19,34,.96));box-shadow:0 25px 80px rgba(0,0,0,.28);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+    .hero-card:before{content:"";position:absolute;width:240px;height:240px;border:1px solid rgba(75,171,255,.25);border-radius:50%;right:-65px;top:-65px;box-shadow:0 0 0 25px rgba(75,171,255,.035),0 0 0 55px rgba(75,171,255,.025)}
+    .symbol{font-size:5rem;color:var(--blue);line-height:1;text-shadow:0 0 35px var(--glow)}.mini-label{color:#8fa8c8;text-transform:uppercase;letter-spacing:.16em;font-size:.72rem}.hero-card strong{font-size:1.45rem;max-width:260px;line-height:1.2}
+    section{padding:62px 0}.section-head{max-width:690px;margin-bottom:30px}h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.045em;line-height:1.1;margin:10px 0 14px}.section-head p,.about p{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service{background:linear-gradient(160deg,rgba(20,34,58,.94),rgba(12,20,35,.94));border:1px solid var(--line);border-radius:19px;padding:23px;min-height:225px;transition:.22s}.service:hover{transform:translateY(-5px);border-color:rgba(57,168,255,.55);box-shadow:0 18px 45px rgba(0,0,0,.2)}
+    .icon{width:44px;height:44px;display:grid;place-items:center;border-radius:13px;background:rgba(57,168,255,.12);color:#79c7ff;font-size:1.35rem;margin-bottom:17px}h3{margin:0 0 9px;font-size:1.12rem}.service p{margin:0;color:var(--muted);font-size:.94rem}
+    .about-box{display:grid;grid-template-columns:.75fr 1.25fr;gap:35px;padding:32px;border-radius:23px;background:linear-gradient(130deg,rgba(19,39,68,.9),rgba(12,20,35,.9));border:1px solid var(--line)}
+    .about-mark{display:grid;place-items:center;min-height:190px;border-radius:17px;background:radial-gradient(circle,rgba(57,168,255,.2),transparent 65%),#0b1425;color:var(--blue);font-size:4rem;font-weight:900}
+    .contact{text-align:center;padding:54px 30px;border-radius:25px;border:1px solid rgba(57,168,255,.25);background:linear-gradient(135deg,rgba(20,57,99,.55),rgba(13,22,39,.9))}
+    .contact p{color:var(--muted);max-width:600px;margin:0 auto 24px}.contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:24px}.contact-detail{color:#c8d8ed;font-size:.95rem;margin-top:18px}
+    footer{padding:28px 0 38px;color:#71839e;border-top:1px solid var(--line);font-size:.85rem}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:760px){.navlinks{gap:12px;font-size:.82rem}.hero{grid-template-columns:1fr;padding:68px 0 52px;gap:30px}.hero-card{min-height:255px}.grid{grid-template-columns:1fr 1fr}.about-box{grid-template-columns:1fr;padding:22px}section{padding:46px 0}}
+    @media(max-width:520px){.wrap{width:min(100% - 28px,1100px)}nav{align-items:flex-start;flex-direction:column;padding:14px 0;gap:8px}.navlinks{width:100%;justify-content:space-between}.hero{padding-top:52px}.grid{grid-template-columns:1fr}.contact{padding:38px 20px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Navegação principal">
+  <a class="brand" href="#inicio">DANIEL<span>.</span></a>
+  <div class="navlinks"><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
+</nav></div></header>
+<main><div class="wrap">
+  <section class="hero" id="inicio">
+    <div>
+      <div class="eyebrow">Portfólio • Design & criação digital</div>
+      <h1>Ideias que<br><span>ganham forma.</span></h1>
+      <p>Design personalizado, materiais gráficos digitais e criação de conteúdo para pessoas, projetos e pequenos negócios. Sua ideia é o ponto de partida.</p>
+      <div class="actions"><a class="btn primary" href="#servicos">Conhecer serviços</a><a class="btn" href="#contato">Fazer um orçamento</a></div>
+    </div>
+    <div class="hero-card"><div class="mini-label">Daniel / Creative & Digital</div><div class="symbol">D<span style="color:#f3f7ff">.</span></div><strong>Design.<br>Criatividade.<br>Comunicação visual.</strong><div class="mini-label">Cada detalhe comunica.</div></div>
+  </section>
+
+  <section id="servicos">
+    <div class="section-head"><div class="eyebrow">O que eu faço</div><h2>Serviços criativos e digitais</h2><p>Materiais personalizados para destacar suas ideias, divulgar seu trabalho e marcar momentos especiais.</p></div>
+    <div class="grid">
+      <article class="service"><div class="icon">✉</div><h3>Convites personalizados</h3><p>Convites digitais para aniversários, celebrações, eventos e ocasiões especiais, com visual pensado para cada tema.</p></article>
+      <article class="service"><div class="icon">♡</div><h3>Cartões para dias especiais</h3><p>Cartões digitais personalizados para aniversários, agradecimentos, datas comemorativas e homenagens.</p></article>
+      <article class="service"><div class="icon">▤</div><h3>Cartões de visita</h3><p>Design de cartões de visita com informações organizadas e identidade visual alinhada à sua atividade.</p></article>
+      <article class="service"><div class="icon">▣</div><h3>Currículos</h3><p>Criação e organização visual de currículos claros, profissionais e fáceis de consultar.</p></article>
+      <article class="service"><div class="icon">✦</div><h3>Logos personalizados</h3><p>Criação de propostas de logotipo para marcas, pequenos negócios, projetos e iniciativas pessoais.</p></article>
+      <article class="service"><div class="icon">▧</div><h3>Portfólios</h3><p>Apresentações de trabalhos, habilidades e serviços em formatos digitais organizados e atraentes.</p></article>
+      <article class="service"><div class="icon">◉</div><h3>Propagandas e anúncios</h3><p>Artes promocionais para divulgar produtos, serviços, ofertas e novidades nas redes sociais.</p></article>
+      <article class="service"><div class="icon">▱</div><h3>Posts para redes sociais</h3><p>Criação de artes para publicações, stories e campanhas digitais, adaptadas à mensagem e ao público.</p></article>
+      <article class="service"><div class="icon">✧</div><h3>Criação visual com IA</h3><p>Imagens personalizadas, conceitos visuais, personagens e ideias criativas desenvolvidas com apoio de ferramentas de inteligência artificial.</p></article>
+      <article class="service"><div class="icon">▧</div><h3>Adesivos personalizados</h3><p>Criação de artes para adesivos com nomes, frases, temas e elementos visuais personalizados.</p></article>
+      <article class="service"><div class="icon">⌘</div><h3>Projetos criativos</h3><p>Desenvolvimento de conceitos, organização de ideias e apoio visual para projetos sob encomenda.</p></article>
+    </div>
+  </section>
+
+  <section id="sobre" class="about"><div class="about-box">
+    <div class="about-mark">D<span style="color:#f3f7ff">/</span></div>
+    <div><div class="eyebrow">Quem está por trás</div><h2>Sobre mim</h2>
+      <p>Sou Daniel, entusiasta de tecnologia, inteligência artificial e criação digital. Gosto de explorar ferramentas, desenvolver ideias e transformar conceitos em materiais visuais úteis e personalizados.</p>
+      <p>Meu objetivo é oferecer um atendimento atencioso, entender a proposta de cada cliente e desenvolver um resultado cuidadoso, funcional e com personalidade.</p>
+    </div>
+  </div></section>
+
+  <section id="contato"><div class="contact">
+    <div class="eyebrow">Vamos conversar?</div><h2>Tem uma ideia? Vamos tirar do papel.</h2>
+    <p>Entre em contato para solicitar um orçamento, consultar a disponibilidade ou explicar o que você precisa. Cada projeto é combinado de acordo com a sua proposta.</p>
+    <div class="contact-links">
+      <a class="btn primary" href="https://wa.me/5544988370632" target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp</a>
+      <a class="btn" href="mailto:danielolisabino@gmail.com?subject=Or%C3%A7amento%20de%20servi%C3%A7o">Enviar um e-mail</a>
+    </div>
+    <div class="contact-detail">WhatsApp: (44) 98837-0632<br>E-mail: danielolisabino@gmail.com</div>
+  </div></section>
+</div></main>
+<footer><div class="wrap"><span>© <span id="year">2026</span> Daniel. Todos os direitos reservados.</span><span>Feito com criatividade e tecnologia.</span></div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
